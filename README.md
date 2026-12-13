@@ -85,6 +85,8 @@ const jayati = {
 
 ## ✦ open source
 
+**Etherpad** · I fixed a bug that could lose your last edit if you opened History and immediately closed the tab. History now waits for the server to acknowledge pending edits. I added browser tests for closing the tab and for two people editing the same line. [Merged PR #8656](https://github.com/ether/etherpad/pull/8656)
+
 **[OrchestratorInc / agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)** <sub>15.7k ★ · 18 merged PRs</sub> · a desktop app for running fleets of AI coding agents. I work on how it feels on Windows and in the shell.
 
 | area | merged PRs |

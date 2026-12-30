@@ -74,9 +74,15 @@ const jayati = {
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <b><a href="https://github.com/JAYATIAHUJA/Delhi-Flood-Early-Warning-System">Delhi Flood Early Warning</a></b> <sub>· PYTHON · LIGHTGBM · GIS</sub><br>
-      Flood risk for all 272 Delhi wards before the monsoon, from an 87%-accurate model on an interactive map.
+    <td valign="top">
+      <b><a href="https://github.com/JAYATIAHUJA/Mirro">Mirro</a></b><br>
+      <sub>REACT · TYPESCRIPT · YJS · FASTIFY · POSTGRESQL</sub>
+      <p>A realtime collaborative whiteboard with offline sync and an AI facilitator that clusters sticky notes, generates editable diagrams and writes cited meeting briefs. <b>6 concurrent editors · 2,000-object benchmark</b> · <a href="https://mirro-qqa2.onrender.com">live ↗</a></p>
+    </td>
+    <td valign="top">
+      <b><a href="https://github.com/JAYATIAHUJA/Delhi-Flood-Early-Warning-System">Delhi Flood Early Warning</a></b><br>
+      <sub>PYTHON · LIGHTGBM · GIS</sub>
+      <p>Flood risk for all 272 Delhi wards before the monsoon, from an 87%-accurate model on an interactive map.</p>
     </td>
   </tr>
 </table>
@@ -84,6 +90,8 @@ const jayati = {
 <sub>also: <a href="https://github.com/JAYATIAHUJA/Finara">Finara</a> · <a href="https://github.com/JAYATIAHUJA/TreeSight">TreeSight</a> · <a href="https://github.com/JAYATIAHUJA/pulse112-tactical-cad">Pulse112</a> · <a href="https://www.jayati.dev">jayati.dev</a></sub>
 
 ## ✦ open source
+
+**[Headlamp](https://github.com/kubernetes-sigs/headlamp)** · Fixed a frontend bug in Kubernetes Advanced Search where multiline values and quoted keys could generate invalid TypeScript autocomplete declarations. Added regression coverage for newlines, quotes and backslashes. [Merged PR #9552](https://github.com/kubernetes-sigs/headlamp/pull/9552)
 
 **Etherpad** · I fixed a bug that could lose your last edit if you opened History and immediately closed the tab. History now waits for the server to acknowledge pending edits. I added browser tests for closing the tab and for two people editing the same line. [Merged PR #8656](https://github.com/ether/etherpad/pull/8656)
 

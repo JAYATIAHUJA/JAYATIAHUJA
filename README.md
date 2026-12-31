@@ -91,6 +91,8 @@ const jayati = {
 
 ## ✦ open source
 
+**[Hermes Agent](https://github.com/NousResearch/hermes-agent)** · I contributed a fix to the desktop chat editor. Pressing Shift+Enter in an empty message box now hides the typing hint, and clearing the box brings it back. I added regression tests for three ways the editor represents line breaks. [My commit](https://github.com/NousResearch/hermes-agent/commit/c89b819ca87d20aa714490561a1dab4586fa6e0c) · [Merged in PR #180409](https://github.com/NousResearch/hermes-agent/pull/180409)
+
 **[Headlamp](https://github.com/kubernetes-sigs/headlamp)** · Fixed a frontend bug in Kubernetes Advanced Search where multiline values and quoted keys could generate invalid TypeScript autocomplete declarations. Added regression coverage for newlines, quotes and backslashes. [Merged PR #9552](https://github.com/kubernetes-sigs/headlamp/pull/9552)
 
 **Etherpad** · I fixed a bug that could lose your last edit if you opened History and immediately closed the tab. History now waits for the server to acknowledge pending edits. I added browser tests for closing the tab and for two people editing the same line. [Merged PR #8656](https://github.com/ether/etherpad/pull/8656)

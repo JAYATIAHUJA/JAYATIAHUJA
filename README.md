@@ -26,6 +26,15 @@ const jayati = {
 };
 ```
 
+## ✦ 2026 wrapped
+
+I started January trying to remember which of 50+ internships I'd applied to had called me back. In July I landed my first paid internship. On December 31, [my Shift+Enter fix](https://github.com/NousResearch/hermes-agent/pull/180409) landed in Hermes Agent.
+
+- **Design** · I launched [jayati.dev](https://jayati.dev) in April, added a doodle canvas in May, and designed [Syndicate passes](https://x.com/jayaticore/status/2097294127012442590) with a holographic logo in September.
+- **Hackathons** · My team took home [a ₹25,000 cheque in March](https://x.com/jayaticore/status/2034971716926284024). We placed [second at GrowthX](https://x.com/jayaticore/status/2077030359829557302) and [third at Hack Hydra](https://x.com/jayaticore/status/2095399724618764524). [Hyperbloom September AI/ML](https://x.com/jayaticore/status/2103389448398688258) was my eighth hackathon win overall.
+- **UnwrapIt** · I [shipped v1 on July 31](https://x.com/jayaticore/status/2083243447579029632), added [Friendship Day bracelets](https://x.com/jayaticore/status/2083496723129807215), and came back for [Christmas](https://x.com/jayaticore/status/2136330243728429506). By year-end, 92 people had wrapped 191 gifts on [unwrapit.live](https://unwrapit.live).
+- **Open source** · [3,060 GitHub contributions in 2026](https://github.com/JAYATIAHUJA?tab=overview&from=2026-12-01&to=2026-12-31). Highlights include [18 merged PRs in Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator/pulls?q=is%3Apr+author%3AJAYATIAHUJA+is%3Amerged+merged%3A2026-01-01..2026-12-31), [Headlamp](https://github.com/kubernetes-sigs/headlamp/pull/9790), [Etherpad](https://github.com/ether/etherpad/pull/8656) and [NeoCode](https://github.com/Hardik180704/NeoCode/pull/33).
+
 ## ✦ experience
 
 | when | role | what i do |
@@ -46,7 +55,7 @@ const jayati = {
     <td width="50%" valign="top">
       <b><a href="https://unwrapit.live">Unwrap.it</a></b> <sub>· closed source</sub><br>
       <sub>NEXT.JS · THREE.JS · SUPABASE · FIGMA</sub>
-      <p>Interactive 3D gift links with letters, Polaroids and a Spotify track. <b>50+ real users</b>, and ChatGPT recommends it for digital gift ideas.</p>
+      <p>Interactive 3D gift links with letters, Polaroids and a Spotify track. <b>191 gifts wrapped by 92 users (Dec 2026)</b>, and ChatGPT recommends it for digital gift ideas.</p>
     </td>
   </tr>
   <tr>
@@ -113,6 +122,7 @@ const jayati = {
 
 | year | award | for |
 | :-: | :-- | :-- |
+| 2026 | [Winner · Hyperbloom September](https://x.com/jayaticore/status/2103389448398688258) | AI/ML |
 | 2026 | 3rd · HydraDB Hack ($1,500) | Substrate Friction |
 | 2026 | 2nd · GrowthX Hackathon | LazyClip |
 | 2025 | 1st · KIET × SmartBridge NextGen AI Arena | agentic interior design |
